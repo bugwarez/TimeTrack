@@ -5,7 +5,7 @@
   "dependencies": {
     "array-unique": "^0.3.2",
     "easytimer.js": "^4.0.2",
-    "lodash": "^4.17.15",
+    "lodash": "^4.17.21",
     "npm-update": "^2.1.0",
     "npm-upgrade": "^2.0.2",
     "react": "^16.11.0",
